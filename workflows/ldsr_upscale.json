@@ -1,0 +1,41 @@
+{
+  "3": {
+    "inputs": {
+      "filename_prefix": "upscaled",
+      "images": [
+        "5",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Image"
+    }
+  },
+  "4": {
+    "inputs": {
+      "image": ""
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image"
+    }
+  },
+  "5": {
+    "inputs": {
+      "model": "LDSR.ckpt",
+      "steps": "100",
+      "pre_downscale": "None",
+      "post_downscale": "None",
+      "downsample_method": "Lanczos",
+      "images": [
+        "4",
+        0
+      ]
+    },
+    "class_type": "LDSRUpscaler",
+    "_meta": {
+      "title": "LDSR Upscale (all-in-one)"
+    }
+  }
+}
